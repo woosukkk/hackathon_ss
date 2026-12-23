@@ -1,0 +1,14 @@
+{
+  "name": "momi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "자취 생활을 가볍게 만드는 momi 디자인 프로토타입",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check planner.js && node --check server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
